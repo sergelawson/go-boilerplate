@@ -1,0 +1,21 @@
+node_modules
+.pnp
+.pnp.js
+.next
+
+.DS_Store
+.env*
+*.pem
+
+.vscode
+.turbo  
+.tsconfig.tsbuildinfo 
+ 
+tmp/*
+
+ out/
+ build
+ dist
+ tmp
+
+ go-boilerplate
